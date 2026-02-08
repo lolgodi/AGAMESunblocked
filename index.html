@@ -2,143 +2,185 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Game Hub</title>
-
+<title>agamesunblocked</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #0a0f1d;
-  color: #00ff66;
+  background:#0b0b10;
+  color:white;
+  font-family:Arial, sans-serif;
+  padding:20px;
+  margin:0;
 }
 
-header {
-  text-align: center;
-  padding: 30px;
-  font-size: 2.5rem;
-  text-shadow: 0 0 10px #00ff66;
+h1 {
+  text-align:center;
+  margin-bottom:30px;
 }
 
-.container {
-  max-width: 900px;
-  margin: auto;
-  padding: 20px;
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:20px;
 }
 
-.game {
-  background: #111827;
-  border-radius: 10px;
-  padding: 15px;
-  margin-bottom: 15px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  box-shadow: 0 0 10px #00ff6688;
+.card {
+  background:#14141d;
+  border-radius:12px;
+  overflow:hidden;
+  border:1px solid #1f1f2b;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
 }
 
-.game span {
-  font-size: 1.2rem;
+.card img {
+  width:100%;
+  height:140px;
+  object-fit:cover;
 }
 
-.game button {
-  background: #00ff66;
-  border: none;
-  color: #111;
-  padding: 10px 15px;
-  border-radius: 6px;
-  font-weight: bold;
-  cursor: pointer;
+.card-content {
+  padding:10px;
+  text-align:center;
 }
 
-.game button:hover {
-  background: #00cc55;
+.card-content p {
+  margin:10px 0;
+  font-weight:bold;
+  font-size:16px;
+}
+
+.card-content button {
+  padding:8px 16px;
+  border:none;
+  border-radius:8px;
+  background:#1f8fff;
+  color:white;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.2s;
+}
+
+.card-content button:hover {
+  background:#0f6ad1;
 }
 </style>
 </head>
-
 <body>
 
-<header>🎮 Gaming Hub</header>
+<h1>agamesunblocked</h1>
 
-<div class="container">
+<div class="grid">
 
-  <div class="game">
-    <span>Eaglercraft (Minecraft 1.8)</span>
-    <button onclick="openAboutBlank('https://eaglercraft-archive.github.io/Koneclient-1.8-web/')">
-      Play
-    </button>
-  </div> 
-
-<div class="game">
-    <span>Eaglercraft (Minecraft 1.5.2-1.12.2)</span>
-    <button onclick="openAboutBlank('https://theminer.netlify.app/')">
-      Play
-    </button>
+<!-- ALL GAMES CARDS -->
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>Ragdoll Archers</p>
+    <button onclick="openAboutBlank('https://bitlifeonline.github.io/ragdoll-archers/')">Play</button>
   </div>
+</div>
 
-  <div class="game">
-    <span>d3 npc shooter </span>
-    <button onclick="openAboutBlank('https://npc3ddshot.lovable.app/')">
-      Play
-    </button>
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>Atari Embed 1</p>
+    <button onclick="openAboutBlank('https://1601976398-atari-embeds.googleusercontent.com/embeds/16cb204cf3a9d4d223a0a3fd8b0eec5d/inner-frame-minified.html')">Play</button>
   </div>
+</div>
 
- 
-
-<div class="game">
-    <span>banana clicker </span>
-    <button onclick="openAboutBlank('https://lolgodi.github.io/banana-empier/')">
-      Play
-    </button>
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>Atari Embed 2</p>
+    <button onclick="openAboutBlank('https://457096026-atari-embeds.googleusercontent.com/embeds/16cb204cf3a9d4d223a0a3fd8b0eec5d/inner-frame-minified.html')">Play</button>
   </div>
+</div>
 
-  <div class="game">
-    <span>Hollow Knight </span>
-    <button onclick="openAboutBlank('https://lolgodi.github.io/Hollow-Knight/')">
-      Play
-    </button>
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>Atari Embed 3</p>
+    <button onclick="openAboutBlank('https://1717876226-atari-embeds.googleusercontent.com/embeds/16cb204cf3a9d4d223a0a3fd8b0eec5d/inner-frame-minified.html')">Play</button>
   </div>
+</div>
 
-<div class="game">
-    <span>1v1.ai </span>
-    <button onclick="openAboutBlank('https://agames1v1.lovable.app/')">
-      Play
-    </button>
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>User Code App Panel</p>
+    <button onclick="openAboutBlank('https://n-m3lgwr2qxcxvoy572l2eckx3mo67ocfu3kitd2q-0lu-script.googleusercontent.com/userCodeAppPanel')">Play</button>
   </div>
+</div>
 
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>Eaglercraft (Minecraft 1.8)</p>
+    <button onclick="openAboutBlank('https://eaglercraft-archive.github.io/Koneclient-1.8-web/')">Play</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>Eaglercraft (Minecraft 1.5.2-1.12.2)</p>
+    <button onclick="openAboutBlank('https://theminer.netlify.app/')">Play</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>d3 npc shooter</p>
+    <button onclick="openAboutBlank('https://npc3ddshot.lovable.app/')">Play</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>Banana Clicker</p>
+    <button onclick="openAboutBlank('https://lolgodi.github.io/banana-empier/')">Play</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>Hollow Knight</p>
+    <button onclick="openAboutBlank('https://lolgodi.github.io/Hollow-Knight/')">Play</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="card-content">
+    <p>1v1.ai</p>
+    <button onclick="openAboutBlank('https://agames1v1.lovable.app/')">Play</button>
+  </div>
+</div>
 
 </div>
 
 <script>
 function openAboutBlank(url) {
   const win = window.open("about:blank", "_blank");
-  if (!win) {
-    alert("Popup blocked. Allow popups.");
-    return;
-  }
-
   win.document.write(`
     <!DOCTYPE html>
     <html>
     <head>
-      <title>Home</title>
+      <title>Game</title>
       <style>
-        html, body {
-          margin: 0;
-          padding: 0;
-          height: 100%;
-          overflow: hidden;
-        }
-        iframe {
-          width: 100%;
-          height: 100%;
-          border: none;
-        }
+        html,body {margin:0; padding:0; width:100%; height:100%; background:black;}
+        iframe {width:100%; height:100%; border:none;}
       </style>
     </head>
     <body>
-      <iframe src="${url}" allowfullscreen></iframe>
+      <iframe src="${url}"
+        sandbox="allow-scripts allow-forms allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-downloads allow-storage-access-by-user-activation"
+        allowfullscreen></iframe>
     </body>
     </html>
   `);
@@ -148,4 +190,3 @@ function openAboutBlank(url) {
 
 </body>
 </html>
-
